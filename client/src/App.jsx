@@ -9,7 +9,7 @@ import Esmoai from './pages/Esmoai';
 import Roadmap from './pages/Roadmap';
 import Findevents from './pages/Findevents';
 import Profile from './components/Profile';
-import Interview from './components/interview'; // Interview page
+import Interview from './components/Interview'; // Interview page
 import InterviewIndex from './components/InterviewIndex';
 import Career from './components/Career';
 import InterviewAnalytics from './components/InterviewAnalytics'; // Import InterviewAnalytics

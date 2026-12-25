@@ -11,10 +11,7 @@ app.use(express.json());
 app.use(cors());
 
 // MongoDB Connection
-mongoose.connect('mongodb://localhost:27017/codershub', {
-  useNewUrlParser: true,
-  useUnifiedTopology: true
-}).then(() => {
+mongoose.connect('mongodb://localhost:27017/codershub').then(() => {
   console.log('MongoDB connected');
 }).catch(err => console.log(err));
 
